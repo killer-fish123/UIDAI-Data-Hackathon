@@ -1,0 +1,18 @@
+{
+  "total_children_enrolled": 1690909,
+  "total_demo_updates": 3597737,
+  "total_bio_updates": 33456647,
+  "lifecycle_gap": -16836283,
+  "gap_percentage": -995.6942094459253,
+  "high_risk_pincodes": 176,
+  "affected_population": 80847,
+  "critical_pincodes": 155,
+  "avg_risk_score": 4.772516551112328,
+  "top_5_states": [
+    "Bihar",
+    "Gujarat",
+    "Meghalaya",
+    "West Bengal",
+    "Uttar Pradesh"
+  ]
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bc0429574c9421fc7045cf77f47ed847 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; top: 10px; left: 50px; width: 400px; 
+                background-color: white; border:2px solid grey; z-index:9999; 
+                padding: 10px; border-radius: 5px;">
+    <b>Spsr Nellore, Andhra Pradesh</b><br>
+    <span style="font-size: 12px;">
+    Avg Risk: 100.0 | Pincodes: 2.0 | Children: 205.0
+    </span>
+    </div>
+    
+    
+            <div class="folium-map" id="map_bc0429574c9421fc7045cf77f47ed847" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bc0429574c9421fc7045cf77f47ed847 = L.map(
+                "map_bc0429574c9421fc7045cf77f47ed847",
+                {
+                    center: [16.33209223765866, 79.56496084323433],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0151585af9e54a88d4a58e29a17fa7db = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_0151585af9e54a88d4a58e29a17fa7db.addTo(map_bc0429574c9421fc7045cf77f47ed847);
+        
+    
+            var marker_7977f19644fdd7f1b2982a14021975b9 = L.marker(
+                [16.853271841010464, 79.09700971734864],
+                {}
+            ).addTo(map_bc0429574c9421fc7045cf77f47ed847);
+        
+    
+            var icon_5ae7db1e57e814826da287a15daa37b6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_7977f19644fdd7f1b2982a14021975b9.setIcon(icon_5ae7db1e57e814826da287a15daa37b6);
+        
+    
+        var popup_a4d8cc42508fb190ff85c192e0f50c56 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_5913a1b10562acbf094f1e3e34feac4c = $(`<div id="html_5913a1b10562acbf094f1e3e34feac4c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 524004</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 102.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 102.0</p>         </div>         </div>`)[0];
+                popup_a4d8cc42508fb190ff85c192e0f50c56.setContent(html_5913a1b10562acbf094f1e3e34feac4c);
+            
+        
+
+        marker_7977f19644fdd7f1b2982a14021975b9.bindPopup(popup_a4d8cc42508fb190ff85c192e0f50c56)
+        ;
+
+        
+    
+    
+            var marker_5d7abdaa5c78b8632b271b199189ea96 = L.marker(
+                [15.810912634306858, 80.03291196912002],
+                {}
+            ).addTo(map_bc0429574c9421fc7045cf77f47ed847);
+        
+    
+            var icon_f7c1926cba1ce1b5022e29b50b61129f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_5d7abdaa5c78b8632b271b199189ea96.setIcon(icon_f7c1926cba1ce1b5022e29b50b61129f);
+        
+    
+        var popup_5dee1cb4136a0af32c5a9cd69a2b2e8e = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_1ca5fe06bd9e35e6efdb645227b2e472 = $(`<div id="html_1ca5fe06bd9e35e6efdb645227b2e472" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 524345</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 103.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 103.0</p>         </div>         </div>`)[0];
+                popup_5dee1cb4136a0af32c5a9cd69a2b2e8e.setContent(html_1ca5fe06bd9e35e6efdb645227b2e472);
+            
+        
+
+        marker_5d7abdaa5c78b8632b271b199189ea96.bindPopup(popup_5dee1cb4136a0af32c5a9cd69a2b2e8e)
+        ;
+
+        
+    
+</script>
+</html>

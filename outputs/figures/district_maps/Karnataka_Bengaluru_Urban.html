@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8523c759cb4c54a5a6aaa54ca8c31335 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; top: 10px; left: 50px; width: 400px; 
+                background-color: white; border:2px solid grey; z-index:9999; 
+                padding: 10px; border-radius: 5px;">
+    <b>Bengaluru Urban, Karnataka</b><br>
+    <span style="font-size: 12px;">
+    Avg Risk: 100.0 | Pincodes: 27.0 | Children: 6,085.0
+    </span>
+    </div>
+    
+    
+            <div class="folium-map" id="map_8523c759cb4c54a5a6aaa54ca8c31335" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8523c759cb4c54a5a6aaa54ca8c31335 = L.map(
+                "map_8523c759cb4c54a5a6aaa54ca8c31335",
+                {
+                    center: [15.259626102328829, 75.85058953205647],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7ab0b39336d4e96a03452740cace0cd0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_7ab0b39336d4e96a03452740cace0cd0.addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var marker_a968d55ded1f1f0a95faa93abd326c31 = L.marker(
+                [16.061277922671657, 76.34569537964138],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_979bd74ecd060a19887b5a424a63ccfa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_a968d55ded1f1f0a95faa93abd326c31.setIcon(icon_979bd74ecd060a19887b5a424a63ccfa);
+        
+    
+        var popup_0e3cc40277eba75b20217d5a3027c0fe = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_80950c156327ab164e54bb56f150993f = $(`<div id="html_80950c156327ab164e54bb56f150993f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560099</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 168.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 168.0</p>         </div>         </div>`)[0];
+                popup_0e3cc40277eba75b20217d5a3027c0fe.setContent(html_80950c156327ab164e54bb56f150993f);
+            
+        
+
+        marker_a968d55ded1f1f0a95faa93abd326c31.bindPopup(popup_0e3cc40277eba75b20217d5a3027c0fe)
+        ;
+
+        
+    
+    
+            var marker_77046f83094aaabfe11f54c2dd9b2e16 = L.marker(
+                [14.470958261244906, 76.92715258296482],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_5035b6b3413369aba76537c192ec7876 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_77046f83094aaabfe11f54c2dd9b2e16.setIcon(icon_5035b6b3413369aba76537c192ec7876);
+        
+    
+        var popup_bdf7ae2a3d73ef65c4aa52bb7402277d = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_6a8505c86003665eea9ef80396b81d4a = $(`<div id="html_6a8505c86003665eea9ef80396b81d4a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560068</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 531.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 531.0</p>         </div>         </div>`)[0];
+                popup_bdf7ae2a3d73ef65c4aa52bb7402277d.setContent(html_6a8505c86003665eea9ef80396b81d4a);
+            
+        
+
+        marker_77046f83094aaabfe11f54c2dd9b2e16.bindPopup(popup_bdf7ae2a3d73ef65c4aa52bb7402277d)
+        ;
+
+        
+    
+    
+            var marker_2a0cf850d2cde48d417a44922007de31 = L.marker(
+                [16.493790972294093, 75.8746607245244],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_2572cc705d67573f2baeba7684271a1b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2a0cf850d2cde48d417a44922007de31.setIcon(icon_2572cc705d67573f2baeba7684271a1b);
+        
+    
+        var popup_12a7595014735665906a94ab65451587 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_a9c2269a6230b61dbc3c0d01ca71ba8d = $(`<div id="html_a9c2269a6230b61dbc3c0d01ca71ba8d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560076</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 290.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 290.0</p>         </div>         </div>`)[0];
+                popup_12a7595014735665906a94ab65451587.setContent(html_a9c2269a6230b61dbc3c0d01ca71ba8d);
+            
+        
+
+        marker_2a0cf850d2cde48d417a44922007de31.bindPopup(popup_12a7595014735665906a94ab65451587)
+        ;
+
+        
+    
+    
+            var marker_2a18e6cd4eeb3ad0abd9c52741dc4ec6 = L.marker(
+                [15.503091761478018, 75.4718415639612],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_1389ac7a1a9dea4c7ff38f13d546c8a3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2a18e6cd4eeb3ad0abd9c52741dc4ec6.setIcon(icon_1389ac7a1a9dea4c7ff38f13d546c8a3);
+        
+    
+        var popup_2883f2cc2d27dfe0e65c9371ad5e31a7 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_b26f176eacc5bdcbc60fe381535f1890 = $(`<div id="html_b26f176eacc5bdcbc60fe381535f1890" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560077</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 296.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 296.0</p>         </div>         </div>`)[0];
+                popup_2883f2cc2d27dfe0e65c9371ad5e31a7.setContent(html_b26f176eacc5bdcbc60fe381535f1890);
+            
+        
+
+        marker_2a18e6cd4eeb3ad0abd9c52741dc4ec6.bindPopup(popup_2883f2cc2d27dfe0e65c9371ad5e31a7)
+        ;
+
+        
+    
+    
+            var marker_87f3a36288c429482ba7fe6ddf6b89bd = L.marker(
+                [15.198059879160688, 75.89626534790314],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_113fa184b5e68d45104fe1ed0ae422dd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_87f3a36288c429482ba7fe6ddf6b89bd.setIcon(icon_113fa184b5e68d45104fe1ed0ae422dd);
+        
+    
+        var popup_f3114ff327963fbc44048b6fdbd7704d = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_e0d21e40e771d909d44551488f65d610 = $(`<div id="html_e0d21e40e771d909d44551488f65d610" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560078</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 290.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 290.0</p>         </div>         </div>`)[0];
+                popup_f3114ff327963fbc44048b6fdbd7704d.setContent(html_e0d21e40e771d909d44551488f65d610);
+            
+        
+
+        marker_87f3a36288c429482ba7fe6ddf6b89bd.bindPopup(popup_f3114ff327963fbc44048b6fdbd7704d)
+        ;
+
+        
+    
+    
+            var marker_b4fa2f3bbf4a10cff77bd6e20dbaf2e4 = L.marker(
+                [14.939716898094533, 74.47606644509418],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_d419fd1e28bc385306662f506a787525 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b4fa2f3bbf4a10cff77bd6e20dbaf2e4.setIcon(icon_d419fd1e28bc385306662f506a787525);
+        
+    
+        var popup_dda707024f7bd4a31a5f1752eaa5675b = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_d27023934b7eb74ff426dfcb82ad4624 = $(`<div id="html_d27023934b7eb74ff426dfcb82ad4624" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560085</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 111.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 111.0</p>         </div>         </div>`)[0];
+                popup_dda707024f7bd4a31a5f1752eaa5675b.setContent(html_d27023934b7eb74ff426dfcb82ad4624);
+            
+        
+
+        marker_b4fa2f3bbf4a10cff77bd6e20dbaf2e4.bindPopup(popup_dda707024f7bd4a31a5f1752eaa5675b)
+        ;
+
+        
+    
+    
+            var marker_6a4b61fe6dafdb5bf449835a506495ef = L.marker(
+                [16.36675681669303, 74.49051065689781],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_5562df13402d8fb80cf2f0badb4705ba = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_6a4b61fe6dafdb5bf449835a506495ef.setIcon(icon_5562df13402d8fb80cf2f0badb4705ba);
+        
+    
+        var popup_2936f23363c74fca153bfa3965f0e34f = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_4abf371044fdc2f708bb51f3937719a8 = $(`<div id="html_4abf371044fdc2f708bb51f3937719a8" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560091</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 178.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 178.0</p>         </div>         </div>`)[0];
+                popup_2936f23363c74fca153bfa3965f0e34f.setContent(html_4abf371044fdc2f708bb51f3937719a8);
+            
+        
+
+        marker_6a4b61fe6dafdb5bf449835a506495ef.bindPopup(popup_2936f23363c74fca153bfa3965f0e34f)
+        ;
+
+        
+    
+    
+            var marker_ef0739de73982acd148740df3d7cc3c9 = L.marker(
+                [14.066135949572276, 76.46607724631077],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_98d05caf9b5248870175146870337173 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_ef0739de73982acd148740df3d7cc3c9.setIcon(icon_98d05caf9b5248870175146870337173);
+        
+    
+        var popup_6ab99ff45bb92cfacbaddf6f2602cef6 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_b5136e40af498191717105b9eb36f675 = $(`<div id="html_b5136e40af498191717105b9eb36f675" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560097</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 148.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 148.0</p>         </div>         </div>`)[0];
+                popup_6ab99ff45bb92cfacbaddf6f2602cef6.setContent(html_b5136e40af498191717105b9eb36f675);
+            
+        
+
+        marker_ef0739de73982acd148740df3d7cc3c9.bindPopup(popup_6ab99ff45bb92cfacbaddf6f2602cef6)
+        ;
+
+        
+    
+    
+            var marker_76146f2ba543bbc3d8fc9f38c4da0495 = L.marker(
+                [15.360520483532454, 75.27971143832029],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_8c779ff6872d1e7c4903af608b1fcfa6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_76146f2ba543bbc3d8fc9f38c4da0495.setIcon(icon_8c779ff6872d1e7c4903af608b1fcfa6);
+        
+    
+        var popup_3f424f975838b53e669fe15d5140e77c = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_d1d6ecaaa1ba77af6849a1c3d9b7ae2a = $(`<div id="html_d1d6ecaaa1ba77af6849a1c3d9b7ae2a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560100</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 351.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 351.0</p>         </div>         </div>`)[0];
+                popup_3f424f975838b53e669fe15d5140e77c.setContent(html_d1d6ecaaa1ba77af6849a1c3d9b7ae2a);
+            
+        
+
+        marker_76146f2ba543bbc3d8fc9f38c4da0495.bindPopup(popup_3f424f975838b53e669fe15d5140e77c)
+        ;
+
+        
+    
+    
+            var marker_94743c430139854efd60dcb488768f92 = L.marker(
+                [14.156469718217053, 76.72785905629765],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_2728222785d0a9ffc6208b05c6ac96d8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_94743c430139854efd60dcb488768f92.setIcon(icon_2728222785d0a9ffc6208b05c6ac96d8);
+        
+    
+        var popup_c67f3ab7acf588a526c00ec30789a01f = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_651a2e86fede5f57203e24fc88c870e9 = $(`<div id="html_651a2e86fede5f57203e24fc88c870e9" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560102</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 127.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 127.0</p>         </div>         </div>`)[0];
+                popup_c67f3ab7acf588a526c00ec30789a01f.setContent(html_651a2e86fede5f57203e24fc88c870e9);
+            
+        
+
+        marker_94743c430139854efd60dcb488768f92.bindPopup(popup_c67f3ab7acf588a526c00ec30789a01f)
+        ;
+
+        
+    
+    
+            var marker_ac3b11305ad741b0a35a94747ce568e3 = L.marker(
+                [14.8653418919535, 76.57961310571622],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_52459e91e5730b21b871c5a5000c3cbb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_ac3b11305ad741b0a35a94747ce568e3.setIcon(icon_52459e91e5730b21b871c5a5000c3cbb);
+        
+    
+        var popup_f3b9249923ef554949d585d82226c455 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_668f2391e2c1456c9f8f65882f7e6913 = $(`<div id="html_668f2391e2c1456c9f8f65882f7e6913" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560103</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 137.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 137.0</p>         </div>         </div>`)[0];
+                popup_f3b9249923ef554949d585d82226c455.setContent(html_668f2391e2c1456c9f8f65882f7e6913);
+            
+        
+
+        marker_ac3b11305ad741b0a35a94747ce568e3.bindPopup(popup_f3b9249923ef554949d585d82226c455)
+        ;
+
+        
+    
+    
+            var marker_4b6f2f13e71cd8bc13928336c87b35f3 = L.marker(
+                [15.284912070889229, 75.54322617990225],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_1be53e16fe333afc945d0d2870bebe6a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_4b6f2f13e71cd8bc13928336c87b35f3.setIcon(icon_1be53e16fe333afc945d0d2870bebe6a);
+        
+    
+        var popup_9f427696d5b2ee1aa82d746bccdd7418 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_77ceaa5d8da94878cbddf9fcce5f239c = $(`<div id="html_77ceaa5d8da94878cbddf9fcce5f239c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 562125</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 153.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 153.0</p>         </div>         </div>`)[0];
+                popup_9f427696d5b2ee1aa82d746bccdd7418.setContent(html_77ceaa5d8da94878cbddf9fcce5f239c);
+            
+        
+
+        marker_4b6f2f13e71cd8bc13928336c87b35f3.bindPopup(popup_9f427696d5b2ee1aa82d746bccdd7418)
+        ;
+
+        
+    
+    
+            var marker_0cfbfdd330c73da4b372fc46475f2fa1 = L.marker(
+                [15.088963479362686, 76.93455991616432],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_d7d5e228d6136e8276a2167f9ca4ea92 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_0cfbfdd330c73da4b372fc46475f2fa1.setIcon(icon_d7d5e228d6136e8276a2167f9ca4ea92);
+        
+    
+        var popup_da5e9e04d1edf972df2d6f33b573cad6 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_ed5a211ac8534c6709659cd4aa5d374f = $(`<div id="html_ed5a211ac8534c6709659cd4aa5d374f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560066</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 276.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 276.0</p>         </div>         </div>`)[0];
+                popup_da5e9e04d1edf972df2d6f33b573cad6.setContent(html_ed5a211ac8534c6709659cd4aa5d374f);
+            
+        
+
+        marker_0cfbfdd330c73da4b372fc46475f2fa1.bindPopup(popup_da5e9e04d1edf972df2d6f33b573cad6)
+        ;
+
+        
+    
+    
+            var marker_2db7893d17669d7ad9bb8c0de362b432 = L.marker(
+                [14.04752807286035, 75.72760196531979],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_35e745754dfaf46f945027124be9e988 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2db7893d17669d7ad9bb8c0de362b432.setIcon(icon_35e745754dfaf46f945027124be9e988);
+        
+    
+        var popup_962699ead7065e13c91753012885a6e9 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_5d35c5cdf34ed4146046d3008be65e7d = $(`<div id="html_5d35c5cdf34ed4146046d3008be65e7d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560064</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 275.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 275.0</p>         </div>         </div>`)[0];
+                popup_962699ead7065e13c91753012885a6e9.setContent(html_5d35c5cdf34ed4146046d3008be65e7d);
+            
+        
+
+        marker_2db7893d17669d7ad9bb8c0de362b432.bindPopup(popup_962699ead7065e13c91753012885a6e9)
+        ;
+
+        
+    
+    
+            var marker_3009ec382f7bad2e1e8b6040d035dcad = L.marker(
+                [15.361458417290411, 76.83969974912475],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_b38791b63614ec54ab746ba190a5158e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_3009ec382f7bad2e1e8b6040d035dcad.setIcon(icon_b38791b63614ec54ab746ba190a5158e);
+        
+    
+        var popup_59f48c63538d6e6b442ad31749406280 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_2a91dfaac1c9cff83d36700c0b9b7bdf = $(`<div id="html_2a91dfaac1c9cff83d36700c0b9b7bdf" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560062</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 172.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 172.0</p>         </div>         </div>`)[0];
+                popup_59f48c63538d6e6b442ad31749406280.setContent(html_2a91dfaac1c9cff83d36700c0b9b7bdf);
+            
+        
+
+        marker_3009ec382f7bad2e1e8b6040d035dcad.bindPopup(popup_59f48c63538d6e6b442ad31749406280)
+        ;
+
+        
+    
+    
+            var marker_3b2f75f7a98c3ff39dbed6d5ed75900c = L.marker(
+                [13.932820795482662, 77.03495435901819],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_551272d6978787aa454e757336ccdcc6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_3b2f75f7a98c3ff39dbed6d5ed75900c.setIcon(icon_551272d6978787aa454e757336ccdcc6);
+        
+    
+        var popup_745fec423480266b914dfcbc541354cf = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_cc13411c879389811b8009dc279cf7bc = $(`<div id="html_cc13411c879389811b8009dc279cf7bc" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560061</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 186.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 186.0</p>         </div>         </div>`)[0];
+                popup_745fec423480266b914dfcbc541354cf.setContent(html_cc13411c879389811b8009dc279cf7bc);
+            
+        
+
+        marker_3b2f75f7a98c3ff39dbed6d5ed75900c.bindPopup(popup_745fec423480266b914dfcbc541354cf)
+        ;
+
+        
+    
+    
+            var marker_ae9531c230ba4f387d60db8d8ee76c11 = L.marker(
+                [14.295921224374755, 76.2355142216662],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_7de5b9646ea063980ab1945fbcdcc6cc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_ae9531c230ba4f387d60db8d8ee76c11.setIcon(icon_7de5b9646ea063980ab1945fbcdcc6cc);
+        
+    
+        var popup_c51f7e0537bbe418cdb0f5cd37277279 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_dccc42883160f9b825170f41c2372e72 = $(`<div id="html_dccc42883160f9b825170f41c2372e72" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560016</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 234.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 234.0</p>         </div>         </div>`)[0];
+                popup_c51f7e0537bbe418cdb0f5cd37277279.setContent(html_dccc42883160f9b825170f41c2372e72);
+            
+        
+
+        marker_ae9531c230ba4f387d60db8d8ee76c11.bindPopup(popup_c51f7e0537bbe418cdb0f5cd37277279)
+        ;
+
+        
+    
+    
+            var marker_2bc16676f8fdffabd1ab3a4a8aa45dd5 = L.marker(
+                [14.974802557348852, 74.76419720395155],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_9b986dd215c96104e6b80b923a56bf06 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2bc16676f8fdffabd1ab3a4a8aa45dd5.setIcon(icon_9b986dd215c96104e6b80b923a56bf06);
+        
+    
+        var popup_a9307006a8cbee81437b259fbe79c639 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_00f8da652c962d2ee3753d2a5f493a2a = $(`<div id="html_00f8da652c962d2ee3753d2a5f493a2a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560029</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 101.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 101.0</p>         </div>         </div>`)[0];
+                popup_a9307006a8cbee81437b259fbe79c639.setContent(html_00f8da652c962d2ee3753d2a5f493a2a);
+            
+        
+
+        marker_2bc16676f8fdffabd1ab3a4a8aa45dd5.bindPopup(popup_a9307006a8cbee81437b259fbe79c639)
+        ;
+
+        
+    
+    
+            var marker_47d816edae32652d3429dfaad6ed645a = L.marker(
+                [15.889742479454782, 76.94683124756774],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_745f098b583da915070a8e5ff69f1aab = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_47d816edae32652d3429dfaad6ed645a.setIcon(icon_745f098b583da915070a8e5ff69f1aab);
+        
+    
+        var popup_70fc8bab5770a10d3bd25cd4e98f4a26 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_db647ee8a71d755d5676f06708399e98 = $(`<div id="html_db647ee8a71d755d5676f06708399e98" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560032</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 208.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 208.0</p>         </div>         </div>`)[0];
+                popup_70fc8bab5770a10d3bd25cd4e98f4a26.setContent(html_db647ee8a71d755d5676f06708399e98);
+            
+        
+
+        marker_47d816edae32652d3429dfaad6ed645a.bindPopup(popup_70fc8bab5770a10d3bd25cd4e98f4a26)
+        ;
+
+        
+    
+    
+            var marker_5ba01b2f091cf2d486ef583961f71a39 = L.marker(
+                [14.085034083448324, 74.26388745466042],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_7582d78fc3c66e2558574d3ca0699ece = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_5ba01b2f091cf2d486ef583961f71a39.setIcon(icon_7582d78fc3c66e2558574d3ca0699ece);
+        
+    
+        var popup_619e18516c2c430ab27994c8a4e7d8ec = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_8a4f118e77cbe00ae76e7ab9fbf5d35c = $(`<div id="html_8a4f118e77cbe00ae76e7ab9fbf5d35c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560035</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 193.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 193.0</p>         </div>         </div>`)[0];
+                popup_619e18516c2c430ab27994c8a4e7d8ec.setContent(html_8a4f118e77cbe00ae76e7ab9fbf5d35c);
+            
+        
+
+        marker_5ba01b2f091cf2d486ef583961f71a39.bindPopup(popup_619e18516c2c430ab27994c8a4e7d8ec)
+        ;
+
+        
+    
+    
+            var marker_f6455b508553ea25c2d17e7bd506ce0c = L.marker(
+                [16.50477052637377, 75.21553130034818],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_172574a96646137338b18ccfbdad10ef = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f6455b508553ea25c2d17e7bd506ce0c.setIcon(icon_172574a96646137338b18ccfbdad10ef);
+        
+    
+        var popup_c263e269a5dda67df68445336359e43c = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_5aa2bf8bd85156e2d23dfc22c811f201 = $(`<div id="html_5aa2bf8bd85156e2d23dfc22c811f201" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560036</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 267.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 267.0</p>         </div>         </div>`)[0];
+                popup_c263e269a5dda67df68445336359e43c.setContent(html_5aa2bf8bd85156e2d23dfc22c811f201);
+            
+        
+
+        marker_f6455b508553ea25c2d17e7bd506ce0c.bindPopup(popup_c263e269a5dda67df68445336359e43c)
+        ;
+
+        
+    
+    
+            var marker_f4a6a11a446f3fba24ff1a119c386a6b = L.marker(
+                [16.60505554294144, 76.3614358941586],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_e545a5806e2518e9c2630ab95c10f3bb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f4a6a11a446f3fba24ff1a119c386a6b.setIcon(icon_e545a5806e2518e9c2630ab95c10f3bb);
+        
+    
+        var popup_811ad8aab1dff2c5dfd735ac1cec063d = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_eb750af41a5e766477153fbe25fc957c = $(`<div id="html_eb750af41a5e766477153fbe25fc957c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560043</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 443.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 443.0</p>         </div>         </div>`)[0];
+                popup_811ad8aab1dff2c5dfd735ac1cec063d.setContent(html_eb750af41a5e766477153fbe25fc957c);
+            
+        
+
+        marker_f4a6a11a446f3fba24ff1a119c386a6b.bindPopup(popup_811ad8aab1dff2c5dfd735ac1cec063d)
+        ;
+
+        
+    
+    
+            var marker_1ba965baf8ac2e4c7bd3649cb217f814 = L.marker(
+                [16.43851098686089, 75.84604009827153],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_7c239818491091c5cad2e51618009c36 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_1ba965baf8ac2e4c7bd3649cb217f814.setIcon(icon_7c239818491091c5cad2e51618009c36);
+        
+    
+        var popup_9aec5cc77cd6ac5f1b0f970d1abf1836 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_3cf91be8b4513acaef88ad1e48fb47b6 = $(`<div id="html_3cf91be8b4513acaef88ad1e48fb47b6" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560045</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 285.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 285.0</p>         </div>         </div>`)[0];
+                popup_9aec5cc77cd6ac5f1b0f970d1abf1836.setContent(html_3cf91be8b4513acaef88ad1e48fb47b6);
+            
+        
+
+        marker_1ba965baf8ac2e4c7bd3649cb217f814.bindPopup(popup_9aec5cc77cd6ac5f1b0f970d1abf1836)
+        ;
+
+        
+    
+    
+            var marker_331f84d75ebe115a8307a8392256c260 = L.marker(
+                [14.9615307117548, 74.40093332417631],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_7b4ef75f9488c098c73cf00287cd364f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_331f84d75ebe115a8307a8392256c260.setIcon(icon_7b4ef75f9488c098c73cf00287cd364f);
+        
+    
+        var popup_fba98914fcb1263e24ff2ca2b311060a = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_056d4395960831ec3f3629df5d562204 = $(`<div id="html_056d4395960831ec3f3629df5d562204" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560047</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 129.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 129.0</p>         </div>         </div>`)[0];
+                popup_fba98914fcb1263e24ff2ca2b311060a.setContent(html_056d4395960831ec3f3629df5d562204);
+            
+        
+
+        marker_331f84d75ebe115a8307a8392256c260.bindPopup(popup_fba98914fcb1263e24ff2ca2b311060a)
+        ;
+
+        
+    
+    
+            var marker_22413cf6102f61b334438e188b731997 = L.marker(
+                [16.212478439911223, 74.60967384097334],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_714213fed9a191456701e607a3b9e8d1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_22413cf6102f61b334438e188b731997.setIcon(icon_714213fed9a191456701e607a3b9e8d1);
+        
+    
+        var popup_b916f252dd43ced54ccd0ace1cdd679a = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_1602309a7471988c0f19dc99ea5cb2aa = $(`<div id="html_1602309a7471988c0f19dc99ea5cb2aa" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560048</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 142.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 142.0</p>         </div>         </div>`)[0];
+                popup_b916f252dd43ced54ccd0ace1cdd679a.setContent(html_1602309a7471988c0f19dc99ea5cb2aa);
+            
+        
+
+        marker_22413cf6102f61b334438e188b731997.bindPopup(popup_b916f252dd43ced54ccd0ace1cdd679a)
+        ;
+
+        
+    
+    
+            var marker_9a33f232c0c44de85d46eeabe2aa72c5 = L.marker(
+                [15.488947953160634, 76.90220157147823],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_89348063c5dea51c3ca58b1d2c15893b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_9a33f232c0c44de85d46eeabe2aa72c5.setIcon(icon_89348063c5dea51c3ca58b1d2c15893b);
+        
+    
+        var popup_82432bb59df3f53f9c75d01f4831bd9d = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_de9e5c2c266267b3b0ba5811047470de = $(`<div id="html_de9e5c2c266267b3b0ba5811047470de" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560058</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 104.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 104.0</p>         </div>         </div>`)[0];
+                popup_82432bb59df3f53f9c75d01f4831bd9d.setContent(html_de9e5c2c266267b3b0ba5811047470de);
+            
+        
+
+        marker_9a33f232c0c44de85d46eeabe2aa72c5.bindPopup(popup_82432bb59df3f53f9c75d01f4831bd9d)
+        ;
+
+        
+    
+    
+            var marker_6691c093a7c9b1c714f60f7e8b27fbba = L.marker(
+                [15.3553068664513, 75.80417549111156],
+                {}
+            ).addTo(map_8523c759cb4c54a5a6aaa54ca8c31335);
+        
+    
+            var icon_ce52c95308ed04e939ccdfedb9d9c536 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_6691c093a7c9b1c714f60f7e8b27fbba.setIcon(icon_ce52c95308ed04e939ccdfedb9d9c536);
+        
+    
+        var popup_c2c845600f2c0945152c3b6483875839 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_d693e4b029d0f2b21e84d5c5dfa7d15e = $(`<div id="html_d693e4b029d0f2b21e84d5c5dfa7d15e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 560037</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 290.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 290.0</p>         </div>         </div>`)[0];
+                popup_c2c845600f2c0945152c3b6483875839.setContent(html_d693e4b029d0f2b21e84d5c5dfa7d15e);
+            
+        
+
+        marker_6691c093a7c9b1c714f60f7e8b27fbba.bindPopup(popup_c2c845600f2c0945152c3b6483875839)
+        ;
+
+        
+    
+</script>
+</html>

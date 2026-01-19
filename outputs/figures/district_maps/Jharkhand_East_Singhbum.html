@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_17f12e76c8556f5517c169ec07aa06cd {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; top: 10px; left: 50px; width: 400px; 
+                background-color: white; border:2px solid grey; z-index:9999; 
+                padding: 10px; border-radius: 5px;">
+    <b>East Singhbum, Jharkhand</b><br>
+    <span style="font-size: 12px;">
+    Avg Risk: 100.0 | Pincodes: 2.0 | Children: 433.0
+    </span>
+    </div>
+    
+    
+            <div class="folium-map" id="map_17f12e76c8556f5517c169ec07aa06cd" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_17f12e76c8556f5517c169ec07aa06cd = L.map(
+                "map_17f12e76c8556f5517c169ec07aa06cd",
+                {
+                    center: [24.38916562684669, 85.24169474897846],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2e3b2781d9b0062943d6b411085e7bc5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_2e3b2781d9b0062943d6b411085e7bc5.addTo(map_17f12e76c8556f5517c169ec07aa06cd);
+        
+    
+            var marker_b39d8447fbf744b2f7b5aa81cc5d691b = L.marker(
+                [23.810720459700917, 84.84937768005972],
+                {}
+            ).addTo(map_17f12e76c8556f5517c169ec07aa06cd);
+        
+    
+            var icon_1b83039ce8d9eb5b77f11bebe57b12a2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b39d8447fbf744b2f7b5aa81cc5d691b.setIcon(icon_1b83039ce8d9eb5b77f11bebe57b12a2);
+        
+    
+        var popup_a199b0fa4a610100878462dc7b745b47 = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_6d667b30f342c1f50cf29bc88f181d5c = $(`<div id="html_6d667b30f342c1f50cf29bc88f181d5c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 831012</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 133.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 133.0</p>         </div>         </div>`)[0];
+                popup_a199b0fa4a610100878462dc7b745b47.setContent(html_6d667b30f342c1f50cf29bc88f181d5c);
+            
+        
+
+        marker_b39d8447fbf744b2f7b5aa81cc5d691b.bindPopup(popup_a199b0fa4a610100878462dc7b745b47)
+        ;
+
+        
+    
+    
+            var marker_defa4b4d710eba27454e3d24279c19cc = L.marker(
+                [24.967610793992463, 85.63401181789719],
+                {}
+            ).addTo(map_17f12e76c8556f5517c169ec07aa06cd);
+        
+    
+            var icon_db0cc1d692a9da6bdb75bb8245e878f4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_defa4b4d710eba27454e3d24279c19cc.setIcon(icon_db0cc1d692a9da6bdb75bb8245e878f4);
+        
+    
+        var popup_80d42e2a87e695af1e63706be3493d0d = L.popup({"maxWidth": 250});
+
+        
+            
+                var html_174b7c275cbd7a1d7d2748dc178b6df3 = $(`<div id="html_174b7c275cbd7a1d7d2748dc178b6df3" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 200px;">             <h4 style="margin: 0 0 5px 0;">Pincode: 831002</h4>             <p style="margin: 2px 0;"><b>Risk Score:</b> <span style="color: darkred;">100.0</span></p>             <p style="margin: 2px 0;"><b>Children:</b> 300.0</p>             <p style="margin: 2px 0;"><b>Gap:</b> 300.0</p>         </div>         </div>`)[0];
+                popup_80d42e2a87e695af1e63706be3493d0d.setContent(html_174b7c275cbd7a1d7d2748dc178b6df3);
+            
+        
+
+        marker_defa4b4d710eba27454e3d24279c19cc.bindPopup(popup_80d42e2a87e695af1e63706be3493d0d)
+        ;
+
+        
+    
+</script>
+</html>
